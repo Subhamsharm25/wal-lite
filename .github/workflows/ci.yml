@@ -23,4 +23,6 @@ jobs:
       - run: python ci.py all
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: reports-${{ matrix.os }}, path: reports/ }
+        with:
+          name: reports-${{ matrix.os }}
+          path: reports/
